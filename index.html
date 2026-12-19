@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Responsive viewport settings -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the browser tab title here. -->
+    <title>Run Like There's No Tomorrow</title>
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Open Graph title here. -->
+    <meta property="og:title" content="Run Like There's No Tomorrow">
+
+    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Open Graph description here. -->
+    <meta property="og:description"
+        content="Life never stops running. Jump over challenges, collect rewards, and survive as long as you can!">
+
+    <!-- Open Graph image placeholder for future publishing -->
+    <meta property="og:image" content="https://your-public-website.com/preview.png">
+
+    <!-- Open Graph public URL placeholder -->
+    <meta property="og:url" content="https://your-public-website.com">
+
+    <meta property="og:type" content="website">
+
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- GAME HEADER -->
+    <header class="game-header">
+
+        <!-- CUSTOMIZATION AND ADJUSTMENT: Change the main displayed game title here. -->
+        <h1 id="gameTitle">Run Like There's No Tomorrow</h1>
+
+        <!-- CUSTOMIZATION AND ADJUSTMENT: Change the game description here. -->
+        <p id="gameDescription">
+            Life is a never-ending journey filled with unexpected challenges.
+            Keep moving forward, overcome obstacles, collect rewards,
+            and prove that you can survive whatever life throws at you!
+        </p>
+
+    </header>
+
+
+    <!-- MAIN GAME CONTAINER -->
+    <main class="game-container">
+
+        <!-- GAME SCORE SECTION -->
+        <section class="score-container">
+
+            <div class="score-box">
+                <h3>Score</h3>
+                <span id="scoreDisplay">0</span>
+            </div>
+
+            <div class="score-box">
+                <h3>High Score</h3>
+                <span id="highScoreDisplay">0</span>
+            </div>
+
+        </section>
+
+
+        <!-- GAME CANVAS SECTION -->
+        <section class="canvas-container">
+
+            <!-- 
+                Logical Canvas Resolution:
+                Width: 960 pixels
+                Height: 450 pixels
+
+                JavaScript will draw:
+                - Young adult runner
+                - Happy face obstacles
+                - Sad face obstacles
+                - Sunset background
+                - Money collectibles
+                - Food collectibles
+            -->
+
+            <canvas id="gameCanvas" width="960" height="450">
+
+                Your browser does not support HTML5 Canvas.
+                Please use a modern web browser.
+
+            </canvas>
+
+
+            <!-- GAME OVER / START OVERLAY -->
+            <div id="gameOverlay" class="game-overlay">
+
+                <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Game Over heading here. -->
+                <h2 id="overlayTitle">Ready for the Challenge?</h2>
+
+                <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Game Over message here. -->
+                <p id="overlayMessage">
+                    Life is full of challenges. How long can you keep running?
+                </p>
+
+                <!-- START / RESTART BUTTON -->
+                <button
+                    id="startButton"
+                    data-start-text="Start Game"
+                    data-restart-text="Restart Game">
+
+                    <!-- CUSTOMIZATION AND ADJUSTMENT: Change the Start button text here. -->
+                    Start Game
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- GAMEPLAY INSTRUCTIONS -->
+        <section class="instructions-container">
+
+            <h2>How to Play</h2>
+
+            <!-- CUSTOMIZATION AND ADJUSTMENT: Change the gameplay instructions here. -->
+            <p id="gameInstructions">
+                Your character automatically runs forward.
+
+                Jump over obstacles to survive!
+
+                <br><br>
+
+                <strong>SPACE</strong> - Jump
+
+                <br>
+
+                <strong>ARROW UP</strong> - Jump
+
+                <br>
+
+                <strong>CLICK</strong> - Jump
+
+                <br>
+
+                <strong>TAP</strong> - Jump
+
+                <br><br>
+
+                Collect money and food along the way.
+                Avoid happy and sad faces that represent life's unexpected challenges.
+
+                The longer you survive, the higher your score!
+            </p>
+
+        </section>
+
+
+        <!-- ASSET LOADING STATUS -->
+        <div id="assetStatus" class="asset-status">
+
+            Loading game assets...
+
+        </div>
+
+    </main>
+
+
+    <!-- GAME FOOTER -->
+    <footer class="game-footer">
+
+        <p>
+            Run Like There's No Tomorrow |
+            Keep Moving Forward.
+        </p>
+
+    </footer>
+
+
+    <!-- Link to external JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
